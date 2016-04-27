@@ -1,13 +1,18 @@
 ### Cambridge, Mass.
 
-**[Curbs](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Curbs/BASEMAP_Curbs.geojson).**
+  - **[Curbs](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Curbs/BASEMAP_Curbs.geojson).**
 Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelchair ramps, and so on, and also curbs that were not visible when it was compiled from flyover imagery ([source](https://twitter.com/CambridgeGIS/status/707549875655864322)).
-**Last updated:** 2010.
-**Format:** GeoJSON.
+    **Last updated:** 2010.
+    **Format:** GeoJSON.
+  - [Sidewalks](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Sidewalks/BASEMAP_Sidewalks.geojson).
+  - [Roads](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Roads/BASEMAP_Roads.geojson). Polygons!
 
-[Sidewalks](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Sidewalks/BASEMAP_Sidewalks.geojson).
+### Miami-Date County, Fla.
 
-[Roads](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Roads/BASEMAP_Roads.geojson). Polygons!
+  - [Edge of Pavement](http://gis.mdc.opendata.arcgis.com/datasets/ddd5b66ef6894b9cb57560764b5b6d88_0?geometry=-81.818%2C25.335%2C-78.072%2C26.077). "A line layer containing the edge of street/road pavement as defined as the outline of publicly traveled streets or roads. The line digitized for the edge of a paved street is the actual edge of pavement, including any paved shoulder."
+    **Last updated:** 2001.
+    **Format:** Shapefile.
+    **License:** Unknown.
 
 ## places with datas
 
@@ -28,9 +33,12 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 - **Santa Monica, Calif.**
     - [Curbs](https://github.com/CityofSantaMonica/GIS/blob/master/streets/right-of-way.geojson). Non-continuous curb lines.
     - [Right of way](https://github.com/CityofSantaMonica/GIS/blob/master/streets/right-of-way.geojson). A single polygon representing the asphalt area.
+
 - **Virginia Beach, Va.**
     - [Road edges](http://gis.data.vbgov.com/datasets/6f4d45b4c360453da268ee4f8d1a963e_0).
+
 - **Milwaukee, Wis.**
-    - [Topo/planimetric data download](http://mclio.maps.arcgis.com/apps/SimpleViewer/index.html?appid=9d71b12ae08440b7af1d092a64b22cb3). Select a square mile area, then select a Topo/Planimetric download, which includes curb edges and more (e.g. tree beds, sidewalks). Formats: DWG, GeoDatabase. 
+    - [Topo/planimetric data download](http://mclio.maps.arcgis.com/apps/SimpleViewer/index.html?appid=9d71b12ae08440b7af1d092a64b22cb3). Select a square mile area, then select a Topo/Planimetric download, which includes curb edges and more (e.g. tree beds, sidewalks). Formats: DWG, GeoDatabase.
+
 - **Raleigh, N.C. (Wake County)**
     - [Road edge](http://data.wake.opendata.arcgis.com/datasets/d2ade1af34a9478a848f117500a176f0_25). Data exists (and is [rendered on the GIS portal](http://maps.raleighnc.gov/iMAPS/index.html)) but the download seems broken.
