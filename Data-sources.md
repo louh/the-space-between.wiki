@@ -7,7 +7,7 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
   - [Sidewalks](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Sidewalks/BASEMAP_Sidewalks.geojson).
   - [Roads](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Roads/BASEMAP_Roads.geojson). Polygons!
 
-### Miami-Date County, Fla.
+### Miami-Dade County, Fla.
 
   - [Edge of Pavement](http://gis.mdc.opendata.arcgis.com/datasets/ddd5b66ef6894b9cb57560764b5b6d88_0?geometry=-81.818%2C25.335%2C-78.072%2C26.077). "A line layer containing the edge of street/road pavement as defined as the outline of publicly traveled streets or roads. The line digitized for the edge of a paved street is the actual edge of pavement, including any paved shoulder."
     **Last updated:** 2001.
