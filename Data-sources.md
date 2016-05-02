@@ -1,3 +1,15 @@
+### Austin, Tex.
+
+  - **[Double line streets](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.zip).** Polygon of all the paved areas. Via [City of Austin GIS](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/coa_gis.html). [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.txt).
+    **Last updated:** 2013.
+    **Format:** Shapefile.
+  - **[Paved areas](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/paved_areas_2013.zip)**. [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/paved_areas_2013.txt).
+    **Last updated:** 2013.
+    **Format:** Shapefile.
+  - **[Driveways](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.zip)**. [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.txt).
+    **Last updated:** 2013.
+    **Format:** Shapefile.
+
 ### Cambridge, Mass.
 
   - **[Curbs](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Curbs/BASEMAP_Curbs.geojson).**
