@@ -1,19 +1,19 @@
 ### Austin, Tex.
 
-  - **[Double line streets](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.zip).** Contiguous polygons of roadbeds. Some neighborhoods are not connected. Via [City of Austin GIS](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/coa_gis.html). [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.txt).
+  - [Double line streets](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.zip). Contiguous polygons of roadbeds. Some neighborhoods are not connected. Via [City of Austin GIS](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/coa_gis.html). [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.txt).
     **Last updated:** 2013.
     **Format:** Shapefile.
-  - **[Paved areas](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/paved_areas_2013.zip)**. Sidewalks, parking lots, etc, not in the roadbed. [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/paved_areas_2013.txt).
+  - [Paved areas](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/paved_areas_2013.zip). Sidewalks, parking lots, etc, not in the roadbed. [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/paved_areas_2013.txt).
     **Last updated:** 2013.
     **Format:** Shapefile.
-  - **[Driveways](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.zip)**. [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.txt).
+  - [Driveways](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.zip). [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.txt).
     **Last updated:** 2013.
     **Format:** Shapefile.
   - Full planimetric data is also available, but it's very large.
 
 ### Cambridge, Mass.
 
-  - **[Curbs](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Curbs/BASEMAP_Curbs.geojson).**
+  - [Curbs](https://github.com/cambridgegis/cambridgegis_data/blob/master/Basemap/Curbs/BASEMAP_Curbs.geojson).
 Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelchair ramps, and so on, and also curbs that were not visible when it was compiled from flyover imagery ([source](https://twitter.com/CambridgeGIS/status/707549875655864322)).
     **Last updated:** 2010.
     **Format:** GeoJSON.
