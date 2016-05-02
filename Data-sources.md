@@ -9,6 +9,7 @@
   - **[Driveways](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.zip)**. [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/driveways_2013.txt).
     **Last updated:** 2013.
     **Format:** Shapefile.
+  - Full planimetric data is also available, but it's very large.
 
 ### Cambridge, Mass.
 
