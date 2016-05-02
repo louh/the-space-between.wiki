@@ -74,5 +74,6 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 
 ### Raleigh, N.C. (Wake County)
   
-  - [Edge of pavement](http://data.wake.opendata.arcgis.com/datasets/90fb6fc095de4af7847cb2ac33f599c0_25). Data exists (and is [rendered on the GIS portal](http://maps.raleighnc.gov/iMAPS/index.html)) but the download seems broken.
+  - [Edge of pavement](http://data.wake.opendata.arcgis.com/datasets/90fb6fc095de4af7847cb2ac33f599c0_25). Data exists (you can see it the layer in their [ArcGIS Web viewer](https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fmaps.raleighnc.gov%2Farcgis%2Frest%2Fservices%2FServices%2FOpenData%2FMapServer%2F25&panel=gallery&suggestField=true), and it is [rendered on the GIS portal](http://maps.raleighnc.gov/iMAPS/index.html)) but the download is broken.
+    **License:** [Open Raleigh Data Policy](https://data.raleighnc.gov/terms). This is a disclaimer, not a license.
 
