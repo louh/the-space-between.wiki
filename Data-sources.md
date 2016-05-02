@@ -63,6 +63,8 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 
   - [Roadway area](http://opendata.dc.gov/datasets/e8299c86b4014f109fedd7e95ae20d52_61). Roads dataset contains shape area layer.
   - [Sidewalks](http://opendata.dc.gov/datasets/2347fa1f3fd9412dbf11aa6441ddca8b_83).
+  - More information.
+     - [Vector Property Geodatabase](http://vpm.dc.gov/). [About](http://www.esri.com/news/arcnews/fall12articles/us-capitals-parkland-to-population-ratio-ranks-high.html).
 
 ## Needs improvement
 
