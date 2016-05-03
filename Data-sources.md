@@ -59,6 +59,11 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
     **Format:** Shapefile, CAD.
     **License:** "Use restrictions: none." [GIS Disclaimer](http://pittsburghpa.gov/dcp/gis/gis-disclaimer).
 
+### Raleigh, N.C. (Wake County)
+  
+  - [Edge of pavement](http://data.wake.opendata.arcgis.com/datasets/90fb6fc095de4af7847cb2ac33f599c0_25). Mostly contiguous polygons, chunked up by tile. View the layer in their [ArcGIS Web viewer](https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fmaps.raleighnc.gov%2Farcgis%2Frest%2Fservices%2FServices%2FOpenData%2FMapServer%2F25&panel=gallery&suggestField=true), and [rendered on the GIS portal](http://maps.raleighnc.gov/iMAPS/index.html)).
+    **License:** [Open Raleigh Data Policy](https://data.raleighnc.gov/terms). This is a disclaimer, not a license.
+
 ### San Francisco, Calif.
 
   - [Curbs and islands](https://data.sfgov.org/Geographic-Locations-and-Boundaries/City-curbs-and-islands-Zipped-Shapefile-Format-/nvxg-zay4?).
@@ -84,9 +89,3 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 ### Nashville, Tenn.
 
   - [Planimetric data on sale for $500](http://www.nashville.gov/Planning-Department/Mapping-and-GIS/Map-and-Data-Sales.aspx). You can see the data in their GIS portal base maps, but attempting to access the inferred ESRI endpoint that would house this information will cause its server to refuse to connect you to it.
-
-### Raleigh, N.C. (Wake County)
-  
-  - [Edge of pavement](http://data.wake.opendata.arcgis.com/datasets/90fb6fc095de4af7847cb2ac33f599c0_25). Data exists (you can see it the layer in their [ArcGIS Web viewer](https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fmaps.raleighnc.gov%2Farcgis%2Frest%2Fservices%2FServices%2FOpenData%2FMapServer%2F25&panel=gallery&suggestField=true), and it is [rendered on the GIS portal](http://maps.raleighnc.gov/iMAPS/index.html)) but the download is broken.
-    **License:** [Open Raleigh Data Policy](https://data.raleighnc.gov/terms). This is a disclaimer, not a license.
-
