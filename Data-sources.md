@@ -89,3 +89,7 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 ### Nashville, Tenn.
 
   - [Planimetric data on sale for $500](http://www.nashville.gov/Planning-Department/Mapping-and-GIS/Map-and-Data-Sales.aspx). You can see the data in their GIS portal base maps, but attempting to access the inferred ESRI endpoint that would house this information will cause its server to refuse to connect you to it.
+
+### Reykjavik, Iceland
+
+  - [Samgöngulínur í Reykjavík](http://opingogn.is/dataset/samgongur-i-reykjavik/resource/570845e9-c9e9-4606-bdd5-a40c85ef62f3) (Transport lines Reykjavik). Edge lines of streets, paths, pavements, parking and biking in Reykjavik. Download is broken.
