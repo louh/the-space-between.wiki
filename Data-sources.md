@@ -1,3 +1,9 @@
+## United Kingdom
+
+**[Ordnance Survey MasterMap Topography Layer](https://www.ordnancesurvey.co.uk/business-and-government/products/topography-layer.html)**. Street area polygons are represented in the data. This data is not open.
+
+## United States
+
 ### Austin, Tex.
 
   - [Double line streets](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.zip). Contiguous polygons of roadbeds. Some neighborhoods are not connected. Via [City of Austin GIS](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/coa_gis.html). [Metadata](ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/regional/double_line_streets_2013.txt).
