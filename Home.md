@@ -4,6 +4,11 @@ Welcome to the the-space-between wiki!
 
 ## Lines of inquiry
 
+### OpenSidewalks
+
+- [OpenSidewalks](https://uwescience.github.io/DSSG2016-Sidewalks/) via the Data Science for Social Good (DSSG) group at the University of Washington.
+- [OpenStreetMap wiki: sidewalk schema](https://wiki.openstreetmap.org/wiki/Proposed_features/sidewalk_schema)
+
 ### #streetfight
 
 - [A Playbook on the Politics of Better Streets](http://www.citylab.com/design/2016/03/janette-sadik-khan-book-handbook-urban-revolution/473145/) &mdash; CityLab
