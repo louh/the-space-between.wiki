@@ -46,6 +46,7 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
   - [Pavement Edges](https://data.cityofnewyork.us/Environment/New-York-City-Pavement-Edges/x9uq-u3qs). Aka curblines.
   - [Sidewalk Features](https://data.cityofnewyork.us/City-Government/Sidewalk-Features/vfx9-tbb6). This is the area for sidewalks (curblines + inside edge of sidewalk).
   - [Roadbed](https://data.cityofnewyork.us/City-Government/Roadbed/xgwd-7vhd). This contains shapes of the asphalt area. There are separate shapes for each leg of road and intersection.
+  - [NYC Planimetrics metadata](https://github.com/CityOfNewYork/nyc-planimetrics/blob/master/Capture_Rules.md#open-space). Look at details for curbs, pavement edges, roadbeds, medians, intersections, and sidewalks.
   - Extra credit:
       - [TreeKit street trees and tree beds](http://treekit.org/map/). Super complete street tree information for some neighbourhoods.
       - [NYC Parks Tree Map](https://tree-map.nycgovparks.org/#treeinfo-183882). NYC Parks official dataset. This is live data.
