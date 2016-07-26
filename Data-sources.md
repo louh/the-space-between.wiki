@@ -1,3 +1,16 @@
+There's no worldwide accepted standard for curb edge datasets. They may even be named differently. Here are different terms that refer to similar data for our purposes:
+
+- Planimetric data
+- Road casings
+- Curb edges
+- Edge of pavement
+- Road bed
+- Roadway area
+- Right of way
+- Double line streets
+
+Please add potential data sets below.
+
 ## United Kingdom
 
 **[Ordnance Survey MasterMap Topography Layer](https://www.ordnancesurvey.co.uk/business-and-government/products/topography-layer.html)**. Street area polygons are represented in the data. This data is not open.
