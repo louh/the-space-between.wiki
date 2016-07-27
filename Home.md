@@ -6,8 +6,11 @@ Welcome to the the-space-between wiki!
 
 ### OpenSidewalks
 
-- [OpenSidewalks](https://uwescience.github.io/DSSG2016-Sidewalks/) via the Data Science for Social Good (DSSG) group at the University of Washington.
-- [OpenStreetMap wiki: sidewalk schema](https://wiki.openstreetmap.org/wiki/Proposed_features/sidewalk_schema)
+Creating an intuitive accessible pedestrian network for OSM
+
+- [OpenSidewalks](https://uwescience.github.io/DSSG2016-Sidewalks/) via the Data Science for Social Good (DSSG) group at the University of Washington. (http://opensidewalks.com/)
+- [OpenStreetMap wiki: sidewalk schema proposal](https://wiki.openstreetmap.org/wiki/Proposed_features/sidewalk_schema)
+- Contact: uwtcat@uw.edu
 
 ### #streetfight
 
