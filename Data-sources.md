@@ -110,6 +110,10 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 
   - [Curbs outline shapefile](http://vicmap.victoria.ca/_GISData/CurbsSHP.zip) from the City of Victoria's [Open Data Catalogue](http://www.victoria.ca/EN/main/city/open-data-catalogue.html)
 
+### Vancouver, BC
+
+  - [Right-of-way widths](http://data.vancouver.ca/datacatalogue/rightofWayWidths.htm) from the City of Vancouver's [Open Data Catalogue](http://data.vancouver.ca/datacatalogue/)
+  - "The street right-of-way widths are the legal, property-line-to-property-line widths of City-owned road. Note this is NOT the physically constructed curb-to-curb distance"
 
 ## Hall of shame
 
