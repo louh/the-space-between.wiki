@@ -104,6 +104,13 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
   - More information.
      - [Vector Property Geodatabase](http://vpm.dc.gov/). [About](http://www.esri.com/news/arcnews/fall12articles/us-capitals-parkland-to-population-ratio-ranks-high.html).
 
+## Canada
+
+### Victoria, BC
+
+  - [Curbs outline shapefile](http://vicmap.victoria.ca/_GISData/CurbsSHP.zip) from the City of Victoria's [Open Data Catalogue](http://www.victoria.ca/EN/main/city/open-data-catalogue.html)
+
+
 ## Hall of shame
 
 ### Nashville, Tenn.
@@ -113,3 +120,5 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 ### Reykjavik, Iceland
 
   - [Samgöngulínur í Reykjavík](http://opingogn.is/dataset/samgongur-i-reykjavik/resource/570845e9-c9e9-4606-bdd5-a40c85ef62f3) (Transport lines Reykjavik). Edge lines of streets, paths, pavements, parking and biking in Reykjavik. Download is broken.
+
+
