@@ -88,6 +88,10 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 
   - [Curbs and islands](https://data.sfgov.org/Geographic-Locations-and-Boundaries/City-curbs-and-islands-Zipped-Shapefile-Format-/nvxg-zay4?).
 
+### Sandy Springs, Georgia.
+
+  - [Buildings, Pavement, Bridges](http://data.coss.opendata.arcgis.com/datasets/eb2c078ee8384dfa99a3fa621c08ee68_102).The field “Layer” delineates if the record is a bridge, building, or road as digitized form aerial photography in 2013.
+
 ### Santa Monica, Calif.
 
   - [Curbs](https://github.com/CityofSantaMonica/GIS/blob/master/streets/right-of-way.geojson). Non-continuous curb lines.
