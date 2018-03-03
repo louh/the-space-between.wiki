@@ -87,6 +87,7 @@ Non-continuous lines, indicating curb edges, minus curb cuts: driveways, wheelch
 ### San Francisco, Calif.
 
   - [Curbs and islands](https://data.sfgov.org/Geographic-Locations-and-Boundaries/City-curbs-and-islands-Zipped-Shapefile-Format-/nvxg-zay4?).
+  - [Sidewalk widths](https://data.sfgov.org/City-Infrastructure/Sidewalk-Widths-Based-on-2014-Study-/u2mj-9tkn), including actual widths and recommended widths.
 
 ### Sandy Springs, Georgia.
 
